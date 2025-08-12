@@ -1,0 +1,125 @@
+2025-08-12 16:58:30.479 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - === SISTEMA DE GERENCIAMENTO DE PRODUTOS - BD CURSOR ===
+2025-08-12 16:58:30.488 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Testando conexão com banco de dados...
+2025-08-12 16:58:30.502 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Driver MySQL carregado com sucesso
+2025-08-12 16:58:30.840 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:30.848 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Conexão com banco de dados estabelecida com sucesso
+2025-08-12 16:58:30.849 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+=== DEMONSTRAÇÃO DAS FUNCIONALIDADES ===
+
+2025-08-12 16:58:30.859 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 1. EXEMPLO DE REGISTRO JSON (FORMATO NOSQL)
+2025-08-12 16:58:30.860 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - =============================================
+2025-08-12 16:58:31.147 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Exemplo de produto em formato JSON NoSQL:
+2025-08-12 16:58:31.148 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - {
+  "id" : 1,
+  "nome" : "Notebook Dell Inspiron",
+  "descricao" : "Notebook 15\" com Intel i5, 8GB RAM, 256GB SSD",
+  "preco" : 2999.99,
+  "quantidadeEstoque" : 15,
+  "categoria" : "Eletrônicos",
+  "status" : "ativo",
+  "dataCadastro" : "2024-01-15T10:30:00",
+  "metadata" : {
+    "version" : "1.0",
+    "createdBy" : "sistema",
+    "lastModified" : "2024-01-15T10:30:00",
+    "tags" : [ "notebook", "dell", "intel", "ssd" ]
+  },
+  "analiseConfianca" : {
+    "scoreConfianca" : 0.95,
+    "totalVendas" : 25,
+    "mediaAvaliacao" : 4.5,
+    "nivelConfianca" : "EXCELENTE"
+  }
+}
+2025-08-12 16:58:31.150 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+2025-08-12 16:58:31.150 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 2. OPERAÇÕES CRUD
+2025-08-12 16:58:31.151 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ==================
+2025-08-12 16:58:31.151 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - CREATE - Inserindo novo produto...
+2025-08-12 16:58:31.159 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.220 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Commit executado com sucesso
+2025-08-12 16:58:31.221 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  com.uniube.bdcursor.dao.ProdutoDAO - Produto inserido com sucesso: Mouse Wireless Logitech
+2025-08-12 16:58:31.223 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Produto inserido com sucesso. ID: 19
+2025-08-12 16:58:31.224 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - READ - Buscando produto por ID...
+2025-08-12 16:58:31.229 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.234 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Produto encontrado: Mouse Wireless Logitech
+2025-08-12 16:58:31.235 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - UPDATE - Atualizando produto...
+2025-08-12 16:58:31.241 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.250 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Commit executado com sucesso
+2025-08-12 16:58:31.250 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  com.uniube.bdcursor.dao.ProdutoDAO - Produto atualizado com sucesso: Mouse Wireless Logitech
+2025-08-12 16:58:31.252 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Produto atualizado com sucesso
+2025-08-12 16:58:31.252 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - DELETE - Removendo produto (soft delete)...
+2025-08-12 16:58:31.259 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.270 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Commit executado com sucesso
+2025-08-12 16:58:31.270 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  com.uniube.bdcursor.dao.ProdutoDAO - Produto removido fisicamente do banco. ID: 19
+2025-08-12 16:58:31.272 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Produto removido com sucesso
+2025-08-12 16:58:31.272 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+2025-08-12 16:58:31.273 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 3. ANÁLISE DE CONFIANÇA (MINERAÇÃO DE DADOS)
+2025-08-12 16:58:31.273 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - =============================================
+2025-08-12 16:58:31.273 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Executando análise de confiança...
+2025-08-12 16:58:31.273 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.s.AnaliseConfiancaService - Iniciando análise de confiança para todos os produtos
+2025-08-12 16:58:31.278 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.331 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.dao.AnaliseConfiancaDAO - Análise de confiança calculada: Análise de confiança calculada com sucesso
+2025-08-12 16:58:31.335 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Commit executado com sucesso
+2025-08-12 16:58:31.337 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.s.AnaliseConfiancaService - Análise de confiança executada com sucesso
+2025-08-12 16:58:31.338 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Análise de confiança executada com sucesso
+2025-08-12 16:58:31.345 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.350 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Total de produtos analisados: 4
+2025-08-12 16:58:31.356 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.360 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Produtos com alta confiança (≥0.80): 1
+2025-08-12 16:58:31.366 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.369 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Produtos com baixa confiança (<0.70): 1
+2025-08-12 16:58:31.374 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.390 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Estatísticas de confiança:
+2025-08-12 16:58:31.391 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Score médio: 0.69
+2025-08-12 16:58:31.392 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Score máximo: 0.85
+2025-08-12 16:58:31.392 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Score mínimo: 0.50
+2025-08-12 16:58:31.393 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Total de vendas: 14
+2025-08-12 16:58:31.393 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+2025-08-12 16:58:31.395 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 4. ESTRATÉGIA DE NEGÓCIO
+2025-08-12 16:58:31.395 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - =========================
+2025-08-12 16:58:31.395 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Gerando estratégias de negócio baseadas na análise de confiança...
+2025-08-12 16:58:31.396 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.s.AnaliseConfiancaService - Gerando estratégias de negócio baseadas na análise de confiança
+2025-08-12 16:58:31.401 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.418 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.dao.AnaliseConfiancaDAO - Estratégias de negócio geradas: 4 produtos analisados
+2025-08-12 16:58:31.423 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.s.AnaliseConfiancaService - Estratégias de negócio geradas: 4 produtos analisados
+2025-08-12 16:58:31.423 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ✓ Estratégias geradas com sucesso:
+2025-08-12 16:58:31.424 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Produto: Mouse Gamer RGB - Estratégia: PRODUTO ESTÁVEL: Manter estratégia atual, investir em marketing
+2025-08-12 16:58:31.424 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Produto: Notebook Dell Inspiron - Estratégia: PRODUTO EM CRESCIMENTO: Reduzir preço, aumentar estoque
+2025-08-12 16:58:31.425 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Produto: Monitor LG 24" - Estratégia: PRODUTO EM CRESCIMENTO: Reduzir preço, aumentar estoque
+2025-08-12 16:58:31.425 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos -   - Produto: TV 65" - Estratégia: PRODUTO EM RISCO: Revisar estratégia, considerar descontinuação
+2025-08-12 16:58:31.426 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+2025-08-12 16:58:31.426 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 5. RELATÓRIOS E CONSULTAS
+2025-08-12 16:58:31.427 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - ==========================
+2025-08-12 16:58:31.432 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.441 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.445 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Total de produtos ativos: 4
+2025-08-12 16:58:31.450 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.455 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Produtos da categoria 'Eletrônicos': 3
+2025-08-12 16:58:31.460 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.463 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Produtos com estoque baixo (≤10): 0
+2025-08-12 16:58:31.467 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.472 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Valor total em estoque - Eletrônicos: R$ 120784.57
+2025-08-12 16:58:31.478 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.480 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Valor total em estoque - Periféricos: R$ 4139.54
+2025-08-12 16:58:31.487 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.496 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.505 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.515 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 16:58:31.527 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.dao.AnaliseConfiancaDAO - Estratégias de negócio geradas: 4 produtos analisados
+2025-08-12 16:58:31.532 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - Relatório de confiança gerado com 4 estratégias
+2025-08-12 16:58:31.533 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+2025-08-12 16:58:31.533 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.b.SistemaGerenciamentoProdutos - 
+=== DEMONSTRAÇÃO CONCLUÍDA COM SUCESSO ===
+2025-08-12 16:58:31.533 [com.uniube.bdcursor.SistemaGerenciamentoProdutos.main()] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados fechada
+2025-08-12 17:04:00.389 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Driver MySQL carregado com sucesso
+2025-08-12 17:04:01.000 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:01.044 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:01.080 [JavaFX Application Thread] INFO  c.u.b.gui.SistemaGerenciamentoGUI - Produtos carregados: 4 registros
+2025-08-12 17:04:01.088 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:01.095 [JavaFX Application Thread] INFO  c.u.b.gui.SistemaGerenciamentoGUI - Clientes carregados: 6 registros
+2025-08-12 17:04:01.101 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:01.105 [JavaFX Application Thread] INFO  c.u.b.gui.SistemaGerenciamentoGUI - Vendas carregadas: 6 registros
+2025-08-12 17:04:01.113 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:01.121 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:01.131 [JavaFX Application Thread] INFO  c.u.bdcursor.config.DatabaseConfig - Conexão com banco de dados estabelecida
+2025-08-12 17:04:02.369 [JavaFX Application Thread] INFO  c.u.b.gui.SistemaGerenciamentoGUI - Interface gráfica iniciada com sucesso!
